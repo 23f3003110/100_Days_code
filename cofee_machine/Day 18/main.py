@@ -1,0 +1,16 @@
+from turtle import Turtle, Screen
+tim = Turtle()
+
+def draw_shape(num_Side):
+    angle = 360 / num_Side
+    for _ in range(num_Side):
+       
+        tim.forward(100)
+        tim.right(angle)
+
+for shape_side_n in range(3,11):
+    draw_shape(shape_side_n)
+
+screen = Screen()
+screen.exitonclick()
+
